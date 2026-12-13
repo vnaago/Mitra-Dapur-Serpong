@@ -14,7 +14,7 @@ Tidak diperlukan instalasi package atau dependency.
 
 1. Download repository melalui GitHub dengan memilih Code → Download ZIP.
 2. Extract file ZIP yang telah diunduh.
-3. Buka folder Mitra-Dapur-Serpong.
+3. Buka folder Mitra-Dapur-Serpong-main.
 4. Klik dua kali file index.html.
 5. Aplikasi akan terbuka secara langsung di browser dan siap digunakan.
 
